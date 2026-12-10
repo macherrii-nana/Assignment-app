@@ -61,4 +61,110 @@ body {
   background-color: #ffffff;
   padding: 10px 8px;
   font-size: 1rem;
+}/* Assignment Details Banner */
+.section-banner {
+  background-color: #ebc9cf;
+  padding: 12px 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #999999;
+  border-bottom: none;
+}
+
+.section-banner h2 {
+  font-size: 1rem;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+/* "+ Add Assignment" button */
+.add-btn {
+  background-color: #ffffff;
+  color: #222222;
+  border: 1px solid #999999;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background-color: #f4dce0;
+}
+
+/* Table layout and borders */
+.table-wrapper {
+  overflow-x: auto;
+  margin-bottom: 30px;
+}
+
+.assignment-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.assignment-table th,
+.assignment-table td {
+  border: 1px solid #cccccc;
+  padding: 8px 10px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* Soft pink column headers */
+.assignment-table th {
+  background-color: #f4dce0;
+  border-color: #999999;
+  font-weight: bold;
+}
+
+/* Left-align the assignment title for readability */
+.assignment-table td.assignment-name {
+  text-align: left;
+}
+
+/* Cross out completed assignments like in your design */
+tr.completed-row td.assignment-name,
+tr.completed-row td.class-name {
+  text-decoration: line-through;
+  color: #666666;
+}
+
+/* Dropdown styling inside the table */
+.table-select {
+  padding: 4px 6px;
+  border: 1px solid #bbbbbb;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+/* Status badge colors matching your screenshot */
+.status-completed {
+  background-color: #d9ead3;
+  color: #274e13;
+}
+
+.status-in-progress {
+  background-color: #fff2cc;
+  color: #7f6000;
+}
+
+.status-not-started {
+  background-color: #f3f3f3;
+  color: #333333;
+}
+
+/* Priority background highlights matching your screenshot */
+.priority-high {
+  background-color: #f4cccc;
+}
+
+.priority-medium {
+  background-color: #fce5cd;
+}
+
+.priority-low {
+  background-color: #eef5f9;
 }

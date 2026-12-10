@@ -68,7 +68,33 @@
 
       </div>
     </section>
+<!-- Assignment Details Section -->
+    <section class="details-section" aria-label="Assignment Details">
+      <!-- Pink Banner Header with "+ Add Assignment" Button -->
+      <div class="section-banner">
+        <h2>ASSIGNMENT DETAILS</h2>
+        <button type="button" class="add-btn" id="openModalBtn">+ Add Assignment</button>
+      </div>
 
+      <!-- Assignment Table -->
+      <div class="table-wrapper">
+        <table class="assignment-table">
+          <thead>
+            <tr>
+              <th>✓</th>
+              <th>Class</th>
+              <th>Assignment</th>
+              <th>Status</th>
+              <th>Priority</th>
+              <th>Due Date</th>
+              <th>Days Left</th>
+            </tr>
+          </thead>
+          <!-- JavaScript will insert assignment rows here -->
+          <tbody id="assignmentTableBody"></tbody>
+        </table>
+      </div>
+    </section>
   </div>
 </body>
 </html>
