@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Sets the character encoding -->
+  <meta charset="UTF-8">
+
+  <!-- Helps the page display correctly on different screen sizes -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Sets the browser tab title -->
+  <title>Assignment Tracker</title>
+
+  <!-- Connects the CSS file -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Connects the JavaScript file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+<!-- Main container that centers the dashboard -->
+  <div class="dashboard-container">
+
+    <!-- Top Banner -->
+    <header class="top-banner">
+      <h1>ASSIGNMENT TRACKER</h1>
+    </header>
+
+    <!-- Summary Cards Section -->
+    <section class="summary-section" aria-label="Assignment Summary">
+      <div class="summary-grid">
+
+        <!-- Card 1: Today's Date -->
+        <div class="summary-card">
+          <div class="card-label">Today's Date</div>
+          <div class="card-value" id="todayDate">--/--/--</div>
+        </div>
+
+        <!-- Card 2: Non-started -->
+        <div class="summary-card">
+          <div class="card-label">Non-started</div>
+          <div class="card-value" id="countNotStarted">0</div>
+        </div>
+
+        <!-- Card 3: Completed -->
+        <div class="summary-card">
+          <div class="card-label">Completed</div>
+          <div class="card-value" id="countCompleted">0</div>
+        </div>
+
+        <!-- Card 4: Total Assignments -->
+        <div class="summary-card">
+          <div class="card-label">Total Assignments</div>
+          <div class="card-value" id="countTotal">0</div>
+        </div>
+
+        <!-- Card 5: In-progress -->
+        <div class="summary-card">
+          <div class="card-label">In-progress</div>
+          <div class="card-value" id="countInProgress">0</div>
+        </div>
+
+        <!-- Card 6: Overdue -->
+        <div class="summary-card">
+          <div class="card-label">Overdue</div>
+          <div class="card-value" id="countOverdue">0</div>
+        </div>
+
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

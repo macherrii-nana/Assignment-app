@@ -1,0 +1,64 @@
+/* Basic page reset and font styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #222222;
+  padding: 20px;
+}
+
+/* Centers the dashboard on the screen */
+.dashboard-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Soft pink top banner matching your design */
+.top-banner {
+  background-color: #ebc9cf;
+  padding: 18px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.top-banner h1 {
+  font-size: 1.2rem;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+/* 3-column by 2-row grid for the 6 summary cards */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  max-width: 550px;
+  margin-bottom: 25px;
+}
+
+/* Individual summary card box */
+.summary-card {
+  border: 1px solid #999999;
+  text-align: center;
+}
+
+/* Soft pink header inside each card */
+.card-label {
+  background-color: #f4dce0;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  border-bottom: 1px solid #999999;
+}
+
+/* White number area inside each card */
+.card-value {
+  background-color: #ffffff;
+  padding: 10px 8px;
+  font-size: 1rem;
+}
