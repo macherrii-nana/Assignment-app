@@ -68,6 +68,38 @@
 
       </div>
     </section>
+    <!-- Add Assignment Popup Modal -->
+    <div class="modal-overlay" id="assignmentModal" hidden>
+      <div class="modal-box" role="dialog" aria-labelledby="modalTitle">
+        <div class="modal-header">
+          <h3 id="modalTitle">Add New Assignment</h3>
+          <button type="button" class="close-btn" id="closeModalBtn" aria-label="Close popup">&times;</button>
+        </div>
+
+        <form id="addAssignmentForm" class="modal-form">
+          <label for="inputClass">Class</label>
+          <input type="text" id="inputClass" placeholder="e.g., AP Lit" required>
+
+          <label for="inputTitle">Assignment Name</label>
+          <input type="text" id="inputTitle" placeholder="e.g., Chapter 5 Essay" required>
+
+          <label for="inputDueDate">Due Date</label>
+          <input type="date" id="inputDueDate" required>
+
+          <label for="inputPriority">Priority Level</label>
+          <select id="inputPriority">
+            <option value="High">High</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="Low">Low</option>
+          </select>
+
+          <div class="modal-actions">
+            <button type="button" class="cancel-btn" id="cancelModalBtn">Cancel</button>
+            <button type="submit" class="save-btn">Save Assignment</button>
+          </div>
+        </form>
+      </div>
+    </div>
 <!-- Assignment Details Section -->
     <section class="details-section" aria-label="Assignment Details">
       <!-- Pink Banner Header with "+ Add Assignment" Button -->

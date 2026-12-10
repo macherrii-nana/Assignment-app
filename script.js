@@ -189,3 +189,58 @@ function updatePriority(id, newPriority) {
 
 // Draws the initial table when the page loads.
 renderAssignments();
+// VARIABLES:
+// Connects JavaScript to the popup modal and form elements.
+const assignmentModal = document.getElementById("assignmentModal");
+const openModalBtn = document.getElementById("openModalBtn");
+const closeModalBtn = document.getElementById("closeModalBtn");
+const cancelModalBtn = document.getElementById("cancelModalBtn");
+const addAssignmentForm = document.getElementById("addAssignmentForm");
+
+// FUNCTION:
+// Opens the popup modal when "+ Add Assignment" is clicked.
+function openModal() {
+  assignmentModal.hidden = false;
+}
+
+// FUNCTION:
+// Closes the popup modal and clears the form inputs.
+function closeModal() {
+  assignmentModal.hidden = true;
+  addAssignmentForm.reset();
+}
+
+// EVENTS:
+// Connects buttons to open and close the popup.
+openModalBtn.addEventListener("click", openModal);
+closeModalBtn.addEventListener("click", closeModal);
+cancelModalBtn.addEventListener("click", closeModal);
+
+// EVENT:
+// Runs when the user submits the "Add New Assignment" form.
+addAssignmentForm.addEventListener("submit", function (event) {
+  // Prevents the page from reloading on form submit.
+  event.preventDefault();
+
+  // Reads the values typed by the user.
+  const className = document.getElementById("inputClass").value.trim();
+  const title = document.getElementById("inputTitle").value.trim();
+  const dueDate = document.getElementById("inputDueDate").value;
+  const priority = document.getElementById("inputPriority").value;
+
+  // Creates a new assignment object.
+  const newAssignment = {
+    id: Date.now(),
+    className: className,
+    title: title,
+    status: "Not-started",
+    priority: priority,
+    dueDate: dueDate,
+    steps: []
+  };
+
+  // Adds the new assignment to the array, redraws the table, and closes the popup.
+  assignments.push(newAssignment);
+  renderAssignments();
+  closeModal();
+});
